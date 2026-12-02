@@ -1,0 +1,2314 @@
+{
+ "song": "キラー APPEND Lv33",
+ "bars": "32-63",
+ "bpm": 196,
+ "sources": [
+  "05-user-fingering-middle.md",
+  "middle-worker-a.md",
+  "middle-worker-b.md",
+  "~/workspace/append-study/sus/474_append.sus"
+ ],
+ "counts": {
+  "green": 11,
+  "cyan": 25,
+  "pink": 40,
+  "total": 76
+ },
+ "units": [
+  {
+   "id": "P1",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "33.25",
+   "notes": [
+    {
+     "tick": 63840,
+     "lane": 4,
+     "width": 4,
+     "center": 6.0,
+     "kind": "クリティカルタップ（フリック）",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 63840,
+     "lane": 8,
+     "width": 3,
+     "center": 9.5,
+     "kind": "クリティカルタップ（フリック右）",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L4w4＋L8w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（クリティカルフリック）。05レポート§2.2／ワーカーA§2.4 桃丸#1"
+  },
+  {
+   "id": "C1",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "33.5",
+   "notes": [
+    {
+     "tick": 64320,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "クリティカルタップ（フリック左）",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 64320,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "クリティカルタップ（フリック左）",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3の同時押し、左手3・2",
+   "source": "同一tickの2ノーツ（クリティカルフリック左）。05レポート§2.2／ワーカーA§2.4 #1"
+  },
+  {
+   "id": "P2",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "33.5",
+   "notes": [
+    {
+     "tick": 64320,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "クリティカルタップ（フリック右）",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 64320,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "クリティカルタップ（フリック右）",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（クリティカルフリック右）。05レポート§2.2／ワーカーA§2.4 桃丸#2"
+  },
+  {
+   "id": "P3",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "34",
+   "notes": [
+    {
+     "tick": 65280,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "クリティカルタップ（フリック右）",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 65280,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "クリティカルタップ（フリック右）",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（クリティカルフリック右）。05レポート§2.2／ワーカーA§2.4 桃丸#3"
+  },
+  {
+   "id": "P4",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "35.875",
+   "notes": [
+    {
+     "tick": 68880,
+     "lane": 7,
+     "width": 2,
+     "center": 8.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 68880,
+     "lane": 10,
+     "width": 2,
+     "center": 11.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L7w2＋L10w2の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ。05レポート§2.2／ワーカーA§2.4 桃丸#4"
+  },
+  {
+   "id": "G1",
+   "color": "green",
+   "kind": "階段",
+   "bars": "37.625–38",
+   "notes": [
+    {
+     "tick": 72240,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    },
+    {
+     "tick": 72480,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 72720,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    },
+    {
+     "tick": 72960,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "スライド始点",
+     "hand": "left",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L9w3→L6w3→L3w3→L0w3の4段階段（下り）、右3・右2・左2・左3。第4段はスライド始点",
+   "source": "単調左下り（中心10.5→7.5→4.5→1.5）、240tick間隔。05レポート§2.3 G1／ワーカーA§3 G1"
+  },
+  {
+   "id": "P5",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "38",
+   "notes": [
+    {
+     "tick": 72960,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 72960,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（フリック）。05レポート§2.2／ワーカーA§2.4 桃丸#5"
+  },
+  {
+   "id": "G2",
+   "color": "green",
+   "kind": "階段",
+   "bars": "38.625–38.75",
+   "notes": [
+    {
+     "tick": 74160,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    },
+    {
+     "tick": 74280,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 74400,
+     "lane": 8,
+     "width": 4,
+     "center": 10.0,
+     "kind": "スライド始点（クリティカル）",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L3w3→L6w3→L8w4の3段階段（上り）、左2・右2・右3。第3段はスライド始点（クリティカル）",
+   "source": "単調右上り（中心4.5→7.5→10.0）、120tick間隔。05レポート§2.3 G2／ワーカーA§3 G2"
+  },
+  {
+   "id": "C2",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "38.75",
+   "notes": [
+    {
+     "tick": 74400,
+     "lane": 0,
+     "width": 4,
+     "center": 2.0,
+     "kind": "クリティカルタップ（フリック）",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 74400,
+     "lane": 4,
+     "width": 4,
+     "center": 6.0,
+     "kind": "クリティカルタップ（フリック）",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w4＋L4w4の同時押し、左手3・2。同じtickのL8w4は緑の階段の第3段",
+   "source": "同一tickの2ノーツ（クリティカルタップ）。05レポート§2.2／ワーカーA§2.4 #2"
+  },
+  {
+   "id": "P6",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "40.375",
+   "notes": [
+    {
+     "tick": 77520,
+     "lane": 5,
+     "width": 4,
+     "center": 7.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 77520,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "クリティカルタップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L5w4＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（クリティカルタップ）。05レポート§2.2／ワーカーA§2.4 桃丸#6"
+  },
+  {
+   "id": "P7",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "40.75",
+   "notes": [
+    {
+     "tick": 78240,
+     "lane": 5,
+     "width": 4,
+     "center": 7.0,
+     "kind": "タップ（フリック右）",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 78240,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "クリティカルタップ（フリック右）",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L5w4＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（フリック右）。05レポート§2.2／ワーカーA§2.4 桃丸#7"
+  },
+  {
+   "id": "P8",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "41.25",
+   "notes": [
+    {
+     "tick": 79200,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 79200,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ。05レポート§2.2／ワーカーA§2.4 桃丸#8"
+  },
+  {
+   "id": "P9",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "41.375",
+   "notes": [
+    {
+     "tick": 79440,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "クリティカルタップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 79440,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（クリティカル）。05レポート§2.2／ワーカーA§2.4 桃丸#9"
+  },
+  {
+   "id": "P10",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "41.5",
+   "notes": [
+    {
+     "tick": 79680,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 79680,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ。05レポート§2.2／ワーカーA§2.4 桃丸#10"
+  },
+  {
+   "id": "P11",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "41.625",
+   "notes": [
+    {
+     "tick": 79920,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 79920,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（クリティカル）。05レポート§2.2／ワーカーA§2.4 桃丸#11"
+  },
+  {
+   "id": "C3",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "41.75",
+   "notes": [
+    {
+     "tick": 80160,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 80160,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3の同時押し、左手3・2",
+   "source": "同一tickの2ノーツ。05レポート§2.2／ワーカーA§2.4 #3"
+  },
+  {
+   "id": "P12",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "41.75",
+   "notes": [
+    {
+     "tick": 80160,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 80160,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ。05レポート§2.2／ワーカーA§2.4 桃丸#12"
+  },
+  {
+   "id": "C4",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "41.875",
+   "notes": [
+    {
+     "tick": 80400,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "クリティカルタップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 80400,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3の同時押し、左手3・2",
+   "source": "同一tickの2ノーツ。05レポート§2.2／ワーカーA§2.4 #4"
+  },
+  {
+   "id": "P13",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "41.875",
+   "notes": [
+    {
+     "tick": 80400,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 80400,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（クリティカル）。05レポート§2.2／ワーカーA§2.4 桃丸#13"
+  },
+  {
+   "id": "P14",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "42",
+   "notes": [
+    {
+     "tick": 80640,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "クリティカルタップ（フリック右）",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 80640,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "クリティカルタップ（フリック右）",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（クリティカルフリック右）。05レポート§2.2／ワーカーA§2.4 桃丸#14"
+  },
+  {
+   "id": "C5",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "42.25",
+   "notes": [
+    {
+     "tick": 81120,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "クリティカルタップ（フリック左）",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 81120,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "クリティカルタップ（フリック左）",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3の同時押し、左手3・2",
+   "source": "同一tickの2ノーツ（クリティカルフリック左）。05レポート§2.2／ワーカーA§2.4 #5"
+  },
+  {
+   "id": "P15",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "42.5",
+   "notes": [
+    {
+     "tick": 81600,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "クリティカルタップ（フリック右）",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 81600,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "クリティカルタップ（フリック右）",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（クリティカルフリック右）。05レポート§2.2／ワーカーA§2.4 桃丸#15"
+  },
+  {
+   "id": "C6",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "42.75",
+   "notes": [
+    {
+     "tick": 82080,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "クリティカルタップ（フリック左）",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 82080,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "クリティカルタップ（フリック左）",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3の同時押し、左手3・2",
+   "source": "同一tickの2ノーツ（クリティカルフリック左）。05レポート§2.2／ワーカーA§2.4 #6"
+  },
+  {
+   "id": "P16",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "43.125",
+   "notes": [
+    {
+     "tick": 82800,
+     "lane": 4,
+     "width": 4,
+     "center": 6.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 82800,
+     "lane": 8,
+     "width": 4,
+     "center": 10.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L4w4＋L8w4の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ。05レポート§2.2／ワーカーA§2.4 桃丸#16"
+  },
+  {
+   "id": "P17",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "43.375",
+   "notes": [
+    {
+     "tick": 83280,
+     "lane": 4,
+     "width": 4,
+     "center": 6.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 83280,
+     "lane": 8,
+     "width": 4,
+     "center": 10.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L4w4＋L8w4の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ。05レポート§2.2／ワーカーA§2.4 桃丸#17"
+  },
+  {
+   "id": "P18",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "43.625",
+   "notes": [
+    {
+     "tick": 83760,
+     "lane": 4,
+     "width": 4,
+     "center": 6.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 83760,
+     "lane": 8,
+     "width": 4,
+     "center": 10.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L4w4＋L8w4の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ。05レポート§2.2／ワーカーA§2.4 桃丸#18"
+  },
+  {
+   "id": "C7",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "43.875",
+   "notes": [
+    {
+     "tick": 84240,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "スライド始点",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 84240,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "スライド始点",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3のスライド始点ペアの同時押し、左手3・2。片手2本同時保持",
+   "source": "同一tickの2ノーツ（スライド始点）。05レポート§2.2／ワーカーA§2.4 #7"
+  },
+  {
+   "id": "P19",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "45",
+   "notes": [
+    {
+     "tick": 86400,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ（フリック右）",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 86400,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "タップ（フリック右）",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（フリック右）。05レポート§2.2／ワーカーA§2.4 桃丸#19"
+  },
+  {
+   "id": "P20",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "45.25",
+   "notes": [
+    {
+     "tick": 86880,
+     "lane": 5,
+     "width": 3,
+     "center": 6.5,
+     "kind": "タップ（フリック右）",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 86880,
+     "lane": 8,
+     "width": 3,
+     "center": 9.5,
+     "kind": "タップ（フリック右）",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L5w3＋L8w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（フリック右）。05レポート§2.2／ワーカーA§2.4 桃丸#20"
+  },
+  {
+   "id": "P21",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "45.5",
+   "notes": [
+    {
+     "tick": 87360,
+     "lane": 4,
+     "width": 3,
+     "center": 5.5,
+     "kind": "タップ（フリック右）",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 87360,
+     "lane": 7,
+     "width": 3,
+     "center": 8.5,
+     "kind": "タップ（フリック右）",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L4w3＋L7w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（フリック右）。05レポート§2.2／ワーカーA§2.4 桃丸#21"
+  },
+  {
+   "id": "P22",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "46",
+   "notes": [
+    {
+     "tick": 88320,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "スライド始点",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 88320,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "スライド始点",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L3w3＋L6w3のスライド始点ペアの同時押し、右手2・3。片手2本同時保持",
+   "source": "同一tickの2ノーツ（スライド始点）。05レポート§2.2／ワーカーA§2.4 桃丸#22"
+  },
+  {
+   "id": "P23",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "46.375",
+   "notes": [
+    {
+     "tick": 89040,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "スライド始点",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 89040,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "スライド始点",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L3w3＋L6w3のスライド始点ペアの同時押し、右手2・3。片手2本同時保持",
+   "source": "同一tickの2ノーツ（スライド始点）。05レポート§2.2／ワーカーA§2.4 桃丸#23"
+  },
+  {
+   "id": "P24",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "46.75",
+   "notes": [
+    {
+     "tick": 89760,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 89760,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ。05レポート§2.2／ワーカーA§2.4 桃丸#24"
+  },
+  {
+   "id": "C8",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "46.875",
+   "notes": [
+    {
+     "tick": 90000,
+     "lane": 2,
+     "width": 3,
+     "center": 3.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 90000,
+     "lane": 5,
+     "width": 3,
+     "center": 6.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L2w3＋L5w3の同時押し、左手3・2",
+   "source": "同一tickの2ノーツ。05レポート§2.2／ワーカーA§2.4 #8"
+  },
+  {
+   "id": "P25",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "47",
+   "notes": [
+    {
+     "tick": 90240,
+     "lane": 5,
+     "width": 4,
+     "center": 7.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 90240,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "クリティカルタップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L5w4＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（クリティカルタップ）。05レポート§2.2／ワーカーA§2.4 桃丸#25"
+  },
+  {
+   "id": "C9",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "47.125",
+   "notes": [
+    {
+     "tick": 90480,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "クリティカルタップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 90480,
+     "lane": 3,
+     "width": 4,
+     "center": 5.0,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w4の同時押し、左手3・2",
+   "source": "同一tickの2ノーツ（L0w3はクリティカルタップ）。05レポート§2.2／ワーカーA§2.4 #9"
+  },
+  {
+   "id": "C10",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "50.375",
+   "notes": [
+    {
+     "tick": 96720,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "スライド始点（クリティカル）",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 96720,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "スライド始点（クリティカル）",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3のスライド始点ペアの同時押し、左手3・2。片手2本同時保持",
+   "source": "同一tickの2ノーツ（スライド始点）。05レポート§2.2／ワーカーB§2.1 水色丸（50.375）"
+  },
+  {
+   "id": "P26",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "51.375",
+   "notes": [
+    {
+     "tick": 98640,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "スライド始点（クリティカル）",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 98640,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "スライド始点（クリティカル）",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3のスライド始点ペアの同時押し、右手2・3。片手2本同時保持",
+   "source": "同一tickの2ノーツ（スライド始点）。05レポート§2.2／ワーカーB§2.1 桃色丸（51.375）"
+  },
+  {
+   "id": "G3",
+   "color": "green",
+   "kind": "階段",
+   "bars": "53–53.1875",
+   "notes": [
+    {
+     "tick": 101760,
+     "lane": 0,
+     "width": 2,
+     "center": 1.0,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 101880,
+     "lane": 2,
+     "width": 2,
+     "center": 3.0,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    },
+    {
+     "tick": 102000,
+     "lane": 4,
+     "width": 2,
+     "center": 5.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 102120,
+     "lane": 6,
+     "width": 2,
+     "center": 7.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L0w2→L2w2→L4w2→L6w2の4段階段（上り）、左3・左2・右2・右3",
+   "source": "単調右上り（中心1.0→3.0→5.0→7.0）、120tick間隔。05レポート§2.3 53（下）／ワーカーB§2.1 53（下）",
+   "note": "A25により、別々の階段2つ連続という主読みが確定。副読み（階段が2つ続いたあと左手がトリル）は63小節の3連続の組について述べられたもので、この組には直接あてはまらない。"
+  },
+  {
+   "id": "G4",
+   "color": "green",
+   "kind": "階段",
+   "bars": "53.25–53.4375",
+   "notes": [
+    {
+     "tick": 102240,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 102360,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    },
+    {
+     "tick": 102480,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 102600,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L0w3→L3w3→L6w3→L9w3の4段階段（上り）、左3・左2・右2・右3",
+   "source": "単調右上り（中心1.5→4.5→7.5→10.5）、120tick間隔。05レポート§2.3 53（上）／ワーカーB§2.1 53（上）",
+   "note": "A25により、別々の階段2つ連続という主読みが確定。副読み（階段が2つ続いたあと左手がトリル）は63小節の3連続の組について述べられたもので、この組には直接あてはまらない。"
+  },
+  {
+   "id": "C11",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "54.25",
+   "notes": [
+    {
+     "tick": 104160,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 104160,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3の同時押し、左手3・2",
+   "source": "同一tickの2ノーツ（タップ）。05レポート§2.2／ワーカーB§2.1 水色丸（54.25）。ワーカーBは「スライド始点」と記すがSUS上はタップ（スライド始点のセルなし）のため種類はタップとして記録"
+  },
+  {
+   "id": "P27",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "54.5",
+   "notes": [
+    {
+     "tick": 104640,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 104640,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（タップ）。05レポート§2.2／ワーカーB§2.1 桃色丸（54.5）。ワーカーBは「スライド始点」と記すがSUS上はタップのため種類はタップとして記録"
+  },
+  {
+   "id": "C12",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "55",
+   "notes": [
+    {
+     "tick": 105600,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "クリティカルタップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 105600,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "スライド始点（クリティカル）",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3の同時押し、左手3・2。L0w3はクリティカルタップ、L3w3はスライド始点",
+   "source": "同一tickの2ノーツ（L0w3クリティカルタップ＋L3w3スライド始点）。05レポート§2.2／ワーカーB§2.1 水色丸（55.0）。ワーカーBは「スライド始点2本」と記すがSUS上のスライド始点はL3w3の1本のみ"
+  },
+  {
+   "id": "P28",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "55.125",
+   "notes": [
+    {
+     "tick": 105840,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "クリティカルタップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 105840,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "クリティカルタップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（クリティカルタップ）。05レポート§2.2／ワーカーB§2.1 桃色丸（55.125）。ワーカーBは「スライド始点」と記すがSUS上はクリティカルタップのため種類はタップとして記録"
+  },
+  {
+   "id": "C13",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "55.25",
+   "notes": [
+    {
+     "tick": 106080,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "クリティカルタップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 106080,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "スライド始点（クリティカル）",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3の同時押し、左手3・2。L0w3はクリティカルタップ、L3w3はスライド始点",
+   "source": "同一tickの2ノーツ（L0w3クリティカルタップ＋L3w3スライド始点）。05レポート§2.2／ワーカーB§2.1 水色丸（55.25）。SUS上のスライド始点はL3w3の1本のみ"
+  },
+  {
+   "id": "P29",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "55.375",
+   "notes": [
+    {
+     "tick": 106320,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "クリティカルタップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 106320,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "クリティカルタップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（クリティカルタップ）。05レポート§2.2／ワーカーB§2.1 桃色丸（55.375）。ワーカーBは「スライド始点」と記すがSUS上はクリティカルタップのため種類はタップとして記録"
+  },
+  {
+   "id": "G5",
+   "color": "green",
+   "kind": "階段",
+   "bars": "55.5–55.6875",
+   "notes": [
+    {
+     "tick": 106560,
+     "lane": 9,
+     "width": 2,
+     "center": 10.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 106680,
+     "lane": 7,
+     "width": 2,
+     "center": 8.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    },
+    {
+     "tick": 106800,
+     "lane": 5,
+     "width": 2,
+     "center": 6.0,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    },
+    {
+     "tick": 106920,
+     "lane": 3,
+     "width": 2,
+     "center": 4.0,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L9w2→L7w2→L5w2→L3w2の4段階段（下り）、右2・右3・左2・左3。右手の指がほかの階段と逆転",
+   "source": "単調左下り（中心10.0→8.0→6.0→4.0）、120tick間隔。05レポート§2.3 55（下）／ワーカーB§2.1 55（下）。右手指の逆転はA24により書き間違いと確定",
+   "note": "A24により、手書きの右手指（L9w2=2・L7w2=3）は2と3の書き間違いと確定。正しい指はL9w2=3（外側＝中指）・L7w2=2（内側＝人差し指）で、v3モデルの割り当て（右3・右2）と完全一致する。手書き通りの指の記録は残す。A25により、55小節の2つの階段は別々の階段の連続という主読みが確定。"
+  },
+  {
+   "id": "G6",
+   "color": "green",
+   "kind": "階段",
+   "bars": "55.75–55.875",
+   "notes": [
+    {
+     "tick": 107040,
+     "lane": 6,
+     "width": 2,
+     "center": 7.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 107160,
+     "lane": 4,
+     "width": 2,
+     "center": 5.0,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    },
+    {
+     "tick": 107280,
+     "lane": 2,
+     "width": 2,
+     "center": 3.0,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w2→L4w2→L2w2の3段階段（下り）、右2・左2・左3",
+   "source": "単調左下り（中心7.0→5.0→3.0）、120tick間隔。05レポート§2.3 55（上）／ワーカーB§2.1 55（上）",
+   "note": "A25により、別々の階段2つ連続という主読みが確定。副読み（階段が2つ続いたあと左手がトリル）は63小節の3連続の組について述べられたもので、この組には直接あてはまらない。"
+  },
+  {
+   "id": "C14",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "56.125",
+   "notes": [
+    {
+     "tick": 107760,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 107760,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3の同時押し、左手3・2",
+   "source": "同一tickの2ノーツ（タップ）。05レポート§2.2／ワーカーB§2.1 水色丸（56.125）。ワーカーBは「スライド始点」と記すがSUS上はタップのため種類はタップとして記録"
+  },
+  {
+   "id": "P30",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "56.25",
+   "notes": [
+    {
+     "tick": 108000,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 108000,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（タップ）。05レポート§2.2／ワーカーB§2.1 桃色丸（56.25）。ワーカーBは「スライド始点」と記すがSUS上はタップのため種類はタップとして記録"
+  },
+  {
+   "id": "C15",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "56.5",
+   "notes": [
+    {
+     "tick": 108480,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 108480,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3の同時押し、左手3・2",
+   "source": "同一tickの2ノーツ（タップ）。05レポート§2.2／ワーカーB§2.1 水色丸（56.5）"
+  },
+  {
+   "id": "P31",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "57",
+   "notes": [
+    {
+     "tick": 109440,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "スライド始点",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 109440,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "クリティカルタップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3。L6w3はスライド始点、L9w3はクリティカルタップ",
+   "source": "同一tickの2ノーツ（L6w3スライド始点＋L9w3クリティカルタップ）。05レポート§2.2／ワーカーB§2.1 桃色丸（57.0）"
+  },
+  {
+   "id": "C16",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "57.125",
+   "notes": [
+    {
+     "tick": 109680,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 109680,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3の同時押し、左手3・2",
+   "source": "同一tickの2ノーツ（タップ）。05レポート§2.2／ワーカーB§2.1 水色丸（57.125）。ワーカーBは「スライド始点」と記すがSUS上はタップのため種類はタップとして記録"
+  },
+  {
+   "id": "P32",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "57.25",
+   "notes": [
+    {
+     "tick": 109920,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "スライド始点",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 109920,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "クリティカルタップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3。L6w3はスライド始点、L9w3はクリティカルタップ",
+   "source": "同一tickの2ノーツ（L6w3スライド始点＋L9w3クリティカルタップ）。05レポート§2.2／ワーカーB§2.1 桃色丸（57.25）"
+  },
+  {
+   "id": "C17",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "57.375",
+   "notes": [
+    {
+     "tick": 110160,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 110160,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3の同時押し、左手3・2",
+   "source": "同一tickの2ノーツ（タップ）。05レポート§2.2／ワーカーB§2.1 水色丸（57.375）。ワーカーBは「スライド始点」と記すがSUS上はタップのため種類はタップとして記録"
+  },
+  {
+   "id": "G7",
+   "color": "green",
+   "kind": "階段",
+   "bars": "57.5–57.6875",
+   "notes": [
+    {
+     "tick": 110400,
+     "lane": 1,
+     "width": 2,
+     "center": 2.0,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 110520,
+     "lane": 3,
+     "width": 2,
+     "center": 4.0,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    },
+    {
+     "tick": 110640,
+     "lane": 5,
+     "width": 2,
+     "center": 6.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 110760,
+     "lane": 7,
+     "width": 2,
+     "center": 8.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L1w2→L3w2→L5w2→L7w2の4段階段（上り）、左3・左2・右2・右3",
+   "source": "単調右上り（中心2.0→4.0→6.0→8.0）、120tick間隔。05レポート§2.3 57（下）／ワーカーB§2.1 57（下）",
+   "note": "A25により、別々の階段2つ連続という主読みが確定。副読み（階段が2つ続いたあと左手がトリル）は63小節の3連続の組について述べられたもので、この組には直接あてはまらない。"
+  },
+  {
+   "id": "G8",
+   "color": "green",
+   "kind": "階段",
+   "bars": "57.75–57.875",
+   "notes": [
+    {
+     "tick": 110880,
+     "lane": 4,
+     "width": 2,
+     "center": 5.0,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    },
+    {
+     "tick": 111000,
+     "lane": 6,
+     "width": 2,
+     "center": 7.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 111120,
+     "lane": 8,
+     "width": 2,
+     "center": 9.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L4w2→L6w2→L8w2の3段階段（上り）、左2・右2・右3",
+   "source": "単調右上り（中心5.0→7.0→9.0）、120tick間隔。05レポート§2.3 57（上）／ワーカーB§2.1 57（上）",
+   "note": "A25により、別々の階段2つ連続という主読みが確定。副読み（階段が2つ続いたあと左手がトリル）は63小節の3連続の組について述べられたもので、この組には直接あてはまらない。"
+  },
+  {
+   "id": "P33",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "58.125",
+   "notes": [
+    {
+     "tick": 111600,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 111600,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（タップ）。05レポート§2.2／ワーカーB§2.1 桃色丸（58.125）。ワーカーBは「スライド始点」と記すがSUS上はタップのため種類はタップとして記録"
+  },
+  {
+   "id": "C18",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "58.25",
+   "notes": [
+    {
+     "tick": 111840,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 111840,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3の同時押し、左手3・2",
+   "source": "同一tickの2ノーツ（タップ）。05レポート§2.2／ワーカーB§2.1 水色丸（58.25）。ワーカーBは「スライド始点」と記すがSUS上はタップのため種類はタップとして記録"
+  },
+  {
+   "id": "P34",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "58.5",
+   "notes": [
+    {
+     "tick": 112320,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 112320,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（タップ）。05レポート§2.2／ワーカーB§2.1 桃色丸（58.5）。ワーカーBは「スライド始点」と記すがSUS上はタップのため種類はタップとして記録"
+  },
+  {
+   "id": "C19",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "59",
+   "notes": [
+    {
+     "tick": 113280,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "クリティカルタップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 113280,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "スライド始点",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3の同時押し、左手3・2。L0w3はクリティカルタップ、L3w3はスライド始点",
+   "source": "同一tickの2ノーツ（L0w3クリティカルタップ＋L3w3スライド始点）。05レポート§2.2／ワーカーB§2.1 水色丸（59.0）。SUS上のスライド始点はL3w3の1本のみ"
+  },
+  {
+   "id": "P35",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "59.125",
+   "notes": [
+    {
+     "tick": 113520,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "スライド始点",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 113520,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "クリティカルタップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3。L6w3はスライド始点、L9w3はクリティカルタップ",
+   "source": "同一tickの2ノーツ（L6w3スライド始点＋L9w3クリティカルタップ）。05レポート§2.2／ワーカーB§2.1 桃色丸（59.125）"
+  },
+  {
+   "id": "C20",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "59.25",
+   "notes": [
+    {
+     "tick": 113760,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "クリティカルタップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 113760,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "スライド始点",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3の同時押し、左手3・2。L0w3はクリティカルタップ、L3w3はスライド始点",
+   "source": "同一tickの2ノーツ（L0w3クリティカルタップ＋L3w3スライド始点）。05レポート§2.2／ワーカーB§2.1 水色丸（59.25）。SUS上のスライド始点はL3w3の1本のみ"
+  },
+  {
+   "id": "P36",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "59.375",
+   "notes": [
+    {
+     "tick": 114000,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "スライド始点",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 114000,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "クリティカルタップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3。L6w3はスライド始点、L9w3はクリティカルタップ",
+   "source": "同一tickの2ノーツ（L6w3スライド始点＋L9w3クリティカルタップ）。05レポート§2.2／ワーカーB§2.1 桃色丸（59.375）"
+  },
+  {
+   "id": "C21",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "60",
+   "notes": [
+    {
+     "tick": 115200,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "スライド始点",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 115200,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "スライド始点",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3のスライド始点ペアの同時押し、左手3・2。片手2本同時保持",
+   "source": "同一tickの2ノーツ（スライド始点）。05レポート§2.2／ワーカーB§2.1 水色丸（60.0）"
+  },
+  {
+   "id": "C22",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "60.375",
+   "notes": [
+    {
+     "tick": 115920,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 115920,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L3w3＋L6w3の同時押し、左手3・2。中央のペアを左手で取る",
+   "source": "同一tickの2ノーツ（タップ）。05レポート§2.2／ワーカーB§2.1 水色丸（60.375）。同じ2レーンのペアを60.875では右手（桃丸）で取る"
+  },
+  {
+   "id": "P37",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "60.5",
+   "notes": [
+    {
+     "tick": 116160,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "スライド始点",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 116160,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "スライド始点",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3のスライド始点ペアの同時押し、右手2・3。片手2本同時保持",
+   "source": "同一tickの2ノーツ（スライド始点）。05レポート§2.2／ワーカーB§2.1 桃色丸（60.5）"
+  },
+  {
+   "id": "P38",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "60.875",
+   "notes": [
+    {
+     "tick": 116880,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 116880,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L3w3＋L6w3の同時押し、右手2・3。中央のペアを右手で取る",
+   "source": "同一tickの2ノーツ（タップ）。05レポート§2.2／ワーカーB§2.1 桃色丸（60.875）。同じ2レーンのペアを60.375では左手（水色丸）で取る"
+  },
+  {
+   "id": "C23",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "61",
+   "notes": [
+    {
+     "tick": 117120,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "スライド始点",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 117120,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "スライド始点",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3のスライド始点ペアの同時押し、左手3・2。片手2本同時保持",
+   "source": "同一tickの2ノーツ（スライド始点）。05レポート§2.2／ワーカーB§2.1 水色丸（61.0）"
+  },
+  {
+   "id": "P39",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "61.5",
+   "notes": [
+    {
+     "tick": 118080,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "スライド始点",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 118080,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "スライド始点",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3のスライド始点ペアの同時押し、右手2・3。片手2本同時保持",
+   "source": "同一tickの2ノーツ（スライド始点）。05レポート§2.2／ワーカーB§2.1 桃色丸（61.5）"
+  },
+  {
+   "id": "C24",
+   "color": "cyan",
+   "kind": "同時押しの1単位化",
+   "bars": "63",
+   "notes": [
+    {
+     "tick": 120960,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 3
+    },
+    {
+     "tick": 120960,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    }
+   ],
+   "notes_text": "L0w3＋L3w3の同時押し、左手3・2",
+   "source": "同一tickの2ノーツ（タップ）。05レポート§2.2／ワーカーB§2.1 水色丸（63.0）"
+  },
+  {
+   "id": "P40",
+   "color": "pink",
+   "kind": "同時押しの1単位化",
+   "bars": "63.125",
+   "notes": [
+    {
+     "tick": 121200,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 121200,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L6w3＋L9w3の同時押し、右手2・3",
+   "source": "同一tickの2ノーツ（タップ）。05レポート§2.2／ワーカーB§2.1 桃色丸（63.125）"
+  },
+  {
+   "id": "G9",
+   "color": "green",
+   "kind": "階段",
+   "bars": "63.5–63.625",
+   "notes": [
+    {
+     "tick": 121920,
+     "lane": 4,
+     "width": 2,
+     "center": 5.0,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    },
+    {
+     "tick": 122040,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 122160,
+     "lane": 8,
+     "width": 4,
+     "center": 10.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L4w2→L6w3→L8w4の3段階段（上り）、左2・右2・右3",
+   "source": "単調右上り（中心5.0→7.5→10.0）、120tick間隔。05レポート§2.3 63 #3／ワーカーB§2.1 63 #3",
+   "note": "A25により、別々の階段3つ連続という主読みが確定。副読みとして、階段が2つ続いたあと左手がトリルになっていると解釈することもできる（A16と同型の解釈の個人差）。"
+  },
+  {
+   "id": "G10",
+   "color": "green",
+   "kind": "階段",
+   "bars": "63.625–63.75",
+   "notes": [
+    {
+     "tick": 122160,
+     "lane": 2,
+     "width": 2,
+     "center": 3.0,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    },
+    {
+     "tick": 122280,
+     "lane": 4,
+     "width": 3,
+     "center": 5.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2
+    },
+    {
+     "tick": 122400,
+     "lane": 6,
+     "width": 4,
+     "center": 8.0,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L2w2→L4w3→L6w4の3段階段（上り）、左2・右2・右3",
+   "source": "単調右上り（中心3.0→5.5→8.0）、120tick間隔。05レポート§2.3 63 #2／ワーカーB§2.1 63 #2",
+   "note": "A25により、別々の階段3つ連続という主読みが確定。副読みとして、階段が2つ続いたあと左手がトリルになっていると解釈することもできる（A16と同型の解釈の個人差）。"
+  },
+  {
+   "id": "G11",
+   "color": "green",
+   "kind": "階段",
+   "bars": "63.75–63.875",
+   "notes": [
+    {
+     "tick": 122400,
+     "lane": 0,
+     "width": 2,
+     "center": 1.0,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    },
+    {
+     "tick": 122520,
+     "lane": 2,
+     "width": 3,
+     "center": 3.5,
+     "kind": "タップ",
+     "hand": "right",
+     "finger": 2,
+     "alt_hand": "left",
+     "alt_finger": 2
+    },
+    {
+     "tick": 122640,
+     "lane": 4,
+     "width": 4,
+     "center": 6.0,
+     "kind": "スライド始点（クリティカル）",
+     "hand": "right",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L0w2→L2w3→L4w4の3段階段（上り）、左2・右2・右3。L2w3には青2と赤2の両方の数字あり",
+   "source": "単調右上り（中心1.0→3.5→6.0）、120tick間隔。05レポート§2.3 63 #1／ワーカーB§2.1 63 #1。L2w3の二重数字はA27により2つの捉え方の併記と確定",
+   "note": "A25により、63小節の3つの階段は別々の階段3つ連続という主読みが確定。副読みとして、階段が2つ続いたあと左手がトリルになっていると解釈することもできる。A27により、L2w3の青「2」と赤「2」の両方は2つの捉え方（水色丸の左手トリル読みと緑丸#1の階段読み）の併記と確定。L0w2の青2は緑丸#1の階段の読み（第1段＝左手人差し指）によるもの。"
+  },
+  {
+   "id": "C25",
+   "color": "cyan",
+   "kind": "トリル",
+   "bars": "63.75–63.875",
+   "notes": [
+    {
+     "tick": 122400,
+     "lane": 0,
+     "width": 2,
+     "center": 1.0,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2
+    },
+    {
+     "tick": 122520,
+     "lane": 2,
+     "width": 3,
+     "center": 3.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 2,
+     "alt_hand": "right",
+     "alt_finger": 2
+    },
+    {
+     "tick": 122640,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "kind": "タップ",
+     "hand": "left",
+     "finger": 3
+    }
+   ],
+   "notes_text": "L0w2→L2w3→L0w3の左手トリル的3ノーツ、左2・左2・左3。1番目のL0w2の青2はトリルの典型（3,2,3）から外れているが、これは緑丸#1の階段の読み（第1段＝左手人差し指）によるもの（A27）。L2w3には青2と赤2の両方の数字あり",
+   "source": "120tick間隔でレーン1.0→3.5→1.5と往復する3ノーツ。05レポート§2.2（水色丸25個のうち唯一の左トリル的）／ワーカーB§2.1・第1章63小節。指の並びとL2w3の二重数字はA27により2つの捉え方の併記と確定",
+   "note": "A27により、L2w3の青「2」と赤「2」の両方は2つの捉え方（水色丸の左手トリル読みと緑丸#1の階段読み）の併記と確定。1番目のL0w2の青2は緑丸#1の階段の読み（第1段＝左手人差し指）によるもので、トリル的な読みの典型（3,2,3）から外れているのはそのため。3番目のL0w3は左3で記録通り。"
+  }
+ ]
+}

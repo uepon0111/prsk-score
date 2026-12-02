@@ -1,0 +1,986 @@
+{
+ "source_image": "IMG_3162.jpeg (64-77 measures)",
+ "long_arrows": [
+  {
+   "chain_start_tick": 122640,
+   "chain_start_measure": "63.0.8750",
+   "chain_end_tick": 123120,
+   "chain_end_measure": "64.0.1250",
+   "hand": "unknown",
+   "user_arrow_color": null,
+   "cells": [
+    {
+     "tick": 122640,
+     "lane": 4,
+     "width": 4,
+     "center": 6.0,
+     "role": "start"
+    },
+    {
+     "tick": 123120,
+     "lane": 8,
+     "width": 4,
+     "center": 10.0,
+     "role": "end"
+    }
+   ],
+   "basis": "始点が63小節(画像範囲外)のため手は不明。終点64.125 L8w4",
+   "v3_hold_start_finger": "右2",
+   "v3_hand_match": null
+  },
+  {
+   "chain_start_tick": 123360,
+   "chain_start_measure": "64.0.2500",
+   "chain_end_tick": 123600,
+   "chain_end_measure": "64.0.3750",
+   "hand": "left",
+   "user_arrow_color": "blue",
+   "cells": [
+    {
+     "tick": 123360,
+     "lane": 2,
+     "width": 2,
+     "center": 3.0,
+     "role": "start"
+    },
+    {
+     "tick": 123480,
+     "lane": 0,
+     "width": 6,
+     "center": 3.0,
+     "role": "hidden_mid"
+    },
+    {
+     "tick": 123600,
+     "lane": 2,
+     "width": 2,
+     "center": 3.0,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の青2 + 青矢印",
+   "v3_hold_start_finger": "左3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 124320,
+   "chain_start_measure": "64.0.7500",
+   "chain_end_tick": 124560,
+   "chain_end_measure": "64.0.8750",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 124320,
+     "lane": 8,
+     "width": 2,
+     "center": 9.0,
+     "role": "start"
+    },
+    {
+     "tick": 124440,
+     "lane": 6,
+     "width": 6,
+     "center": 9.0,
+     "role": "hidden_mid"
+    },
+    {
+     "tick": 124560,
+     "lane": 8,
+     "width": 2,
+     "center": 9.0,
+     "role": "end"
+    }
+   ],
+   "basis": "推測: 64小節の黄色いロング(赤矢印)というタスク指示の記述と整合。矢印の色は目視未確認",
+   "v3_hold_start_finger": "右3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 125280,
+   "chain_start_measure": "65.0.2500",
+   "chain_end_tick": 125520,
+   "chain_end_measure": "65.0.3750",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 125280,
+     "lane": 2,
+     "width": 2,
+     "center": 3.0,
+     "role": "start"
+    },
+    {
+     "tick": 125400,
+     "lane": 0,
+     "width": 6,
+     "center": 3.0,
+     "role": "hidden_mid"
+    },
+    {
+     "tick": 125520,
+     "lane": 2,
+     "width": 2,
+     "center": 3.0,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の赤2 + 赤矢印",
+   "v3_hold_start_finger": "左3",
+   "v3_hand_match": "不一致"
+  },
+  {
+   "chain_start_tick": 126480,
+   "chain_start_measure": "65.0.8750",
+   "chain_end_tick": 126960,
+   "chain_end_measure": "66.0.1250",
+   "hand": "left",
+   "user_arrow_color": "blue",
+   "cells": [
+    {
+     "tick": 126480,
+     "lane": 4,
+     "width": 4,
+     "center": 6.0,
+     "role": "start"
+    },
+    {
+     "tick": 126960,
+     "lane": 0,
+     "width": 4,
+     "center": 2.0,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の青3 + 青矢印",
+   "v3_hold_start_finger": "左2",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 127680,
+   "chain_start_measure": "66.0.5000",
+   "chain_end_tick": 128160,
+   "chain_end_measure": "66.0.7500",
+   "hand": "left",
+   "user_arrow_color": "blue",
+   "cells": [
+    {
+     "tick": 127680,
+     "lane": 0,
+     "width": 6,
+     "center": 3.0,
+     "role": "start"
+    },
+    {
+     "tick": 128160,
+     "lane": 5,
+     "width": 2,
+     "center": 6.0,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の青矢印のみ (三角ロングの左側。青丸ではなく矢印)",
+   "v3_hold_start_finger": "左",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 127680,
+   "chain_start_measure": "66.0.5000",
+   "chain_end_tick": 128159,
+   "chain_end_measure": "66.0.7495",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 127680,
+     "lane": 6,
+     "width": 6,
+     "center": 9.0,
+     "role": "start"
+    },
+    {
+     "tick": 128159,
+     "lane": 5,
+     "width": 2,
+     "center": 6.0,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の赤丸 + 赤矢印 (三角ロングの右側)",
+   "v3_hold_start_finger": "右",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 130560,
+   "chain_start_measure": "68.0.0000",
+   "chain_end_tick": 131040,
+   "chain_end_measure": "68.0.2500",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 130560,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "role": "start"
+    },
+    {
+     "tick": 131040,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の赤3 + 赤矢印",
+   "v3_hold_start_finger": "右3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 131520,
+   "chain_start_measure": "68.0.5000",
+   "chain_end_tick": 132000,
+   "chain_end_measure": "68.0.7500",
+   "hand": "left",
+   "user_arrow_color": "blue",
+   "cells": [
+    {
+     "tick": 131520,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "role": "start"
+    },
+    {
+     "tick": 132000,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の青2 + 水色丸 (矢印の色は推測)",
+   "v3_hold_start_finger": "左3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 133920,
+   "chain_start_measure": "69.0.7500",
+   "chain_end_tick": 134400,
+   "chain_end_measure": "70.0.0000",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 133920,
+     "lane": 8,
+     "width": 4,
+     "center": 10.0,
+     "role": "start"
+    },
+    {
+     "tick": 134400,
+     "lane": 0,
+     "width": 4,
+     "center": 2.0,
+     "role": "end"
+    }
+   ],
+   "basis": "推測: 終点70.0がフリック右向き。始点の青2は隣のL0w4タップのもの",
+   "v3_hold_start_finger": "右3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 134640,
+   "chain_start_measure": "70.0.1250",
+   "chain_end_tick": 135600,
+   "chain_end_measure": "70.0.6250",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 134640,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "role": "start"
+    },
+    {
+     "tick": 135600,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の赤3 + 赤矢印 (ズームで確認)",
+   "v3_hold_start_finger": "右3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 135360,
+   "chain_start_measure": "70.0.5000",
+   "chain_end_tick": 136080,
+   "chain_end_measure": "70.0.8750",
+   "hand": "left",
+   "user_arrow_color": "blue",
+   "cells": [
+    {
+     "tick": 135360,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "role": "start"
+    },
+    {
+     "tick": 136050,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "role": "hidden_mid"
+    },
+    {
+     "tick": 136080,
+     "lane": 4,
+     "width": 4,
+     "center": 6.0,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の青3 + 青矢印 (メイト対の先行)",
+   "v3_hold_start_finger": "左3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 135600,
+   "chain_start_measure": "70.0.6250",
+   "chain_end_tick": 136080,
+   "chain_end_measure": "70.0.8750",
+   "hand": "left",
+   "user_arrow_color": "blue",
+   "cells": [
+    {
+     "tick": 135600,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "role": "start"
+    },
+    {
+     "tick": 135840,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "role": "hidden_mid"
+    },
+    {
+     "tick": 136050,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "role": "hidden_mid"
+    },
+    {
+     "tick": 136080,
+     "lane": 0,
+     "width": 4,
+     "center": 2.0,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の青2 + 青矢印 (メイト対の後続)",
+   "v3_hold_start_finger": "左2",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 137280,
+   "chain_start_measure": "71.0.5000",
+   "chain_end_tick": 137760,
+   "chain_end_measure": "71.0.7500",
+   "hand": "left",
+   "user_arrow_color": "blue",
+   "cells": [
+    {
+     "tick": 137280,
+     "lane": 4,
+     "width": 3,
+     "center": 5.5,
+     "role": "start"
+    },
+    {
+     "tick": 137760,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の青2 + 青矢印",
+   "v3_hold_start_finger": "左2",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 137280,
+   "chain_start_measure": "71.0.5000",
+   "chain_end_tick": 137759,
+   "chain_end_measure": "71.0.7495",
+   "hand": "left",
+   "user_arrow_color": "blue",
+   "cells": [
+    {
+     "tick": 137280,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "role": "start"
+    },
+    {
+     "tick": 137759,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の青3 + 青矢印",
+   "v3_hold_start_finger": "左3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 137760,
+   "chain_start_measure": "71.0.7500",
+   "chain_end_tick": 138239,
+   "chain_end_measure": "71.0.9995",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 137760,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "role": "start"
+    },
+    {
+     "tick": 138239,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の赤3 + 赤矢印",
+   "v3_hold_start_finger": "右3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 137760,
+   "chain_start_measure": "71.0.7500",
+   "chain_end_tick": 138240,
+   "chain_end_measure": "72.0.0000",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 137760,
+     "lane": 5,
+     "width": 3,
+     "center": 6.5,
+     "role": "start"
+    },
+    {
+     "tick": 138240,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の赤2 + 赤矢印",
+   "v3_hold_start_finger": "右2",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 138960,
+   "chain_start_measure": "72.0.3750",
+   "chain_end_tick": 139440,
+   "chain_end_measure": "72.0.6250",
+   "hand": "left",
+   "user_arrow_color": "blue",
+   "cells": [
+    {
+     "tick": 138960,
+     "lane": 1,
+     "width": 2,
+     "center": 2.0,
+     "role": "start"
+    },
+    {
+     "tick": 139440,
+     "lane": 1,
+     "width": 2,
+     "center": 2.0,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の青2 + 青矢印",
+   "v3_hold_start_finger": "左3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 138960,
+   "chain_start_measure": "72.0.3750",
+   "chain_end_tick": 139440,
+   "chain_end_measure": "72.0.6250",
+   "hand": "left",
+   "user_arrow_color": "blue",
+   "cells": [
+    {
+     "tick": 138960,
+     "lane": 4,
+     "width": 2,
+     "center": 5.0,
+     "role": "start"
+    },
+    {
+     "tick": 139440,
+     "lane": 4,
+     "width": 2,
+     "center": 5.0,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の青矢印 (数字なし、L1w2と対)",
+   "v3_hold_start_finger": "左2",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 139440,
+   "chain_start_measure": "72.0.6250",
+   "chain_end_tick": 139920,
+   "chain_end_measure": "72.0.8750",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 139440,
+     "lane": 6,
+     "width": 2,
+     "center": 7.0,
+     "role": "start"
+    },
+    {
+     "tick": 139920,
+     "lane": 6,
+     "width": 2,
+     "center": 7.0,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の赤2 + 赤矢印",
+   "v3_hold_start_finger": "右2",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 139440,
+   "chain_start_measure": "72.0.6250",
+   "chain_end_tick": 139920,
+   "chain_end_measure": "72.0.8750",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 139440,
+     "lane": 9,
+     "width": 2,
+     "center": 10.0,
+     "role": "start"
+    },
+    {
+     "tick": 139920,
+     "lane": 9,
+     "width": 2,
+     "center": 10.0,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の赤3 + 赤矢印",
+   "v3_hold_start_finger": "右3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 139920,
+   "chain_start_measure": "72.0.8750",
+   "chain_end_tick": 140400,
+   "chain_end_measure": "73.0.1250",
+   "hand": "left",
+   "user_arrow_color": "blue",
+   "cells": [
+    {
+     "tick": 139920,
+     "lane": 4,
+     "width": 2,
+     "center": 5.0,
+     "role": "start"
+    },
+    {
+     "tick": 140400,
+     "lane": 4,
+     "width": 2,
+     "center": 5.0,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の青矢印 (数字なし)",
+   "v3_hold_start_finger": "左2",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 139920,
+   "chain_start_measure": "72.0.8750",
+   "chain_end_tick": 140400,
+   "chain_end_measure": "73.0.1250",
+   "hand": "left",
+   "user_arrow_color": "blue",
+   "cells": [
+    {
+     "tick": 139920,
+     "lane": 1,
+     "width": 2,
+     "center": 2.0,
+     "role": "start"
+    },
+    {
+     "tick": 140400,
+     "lane": 1,
+     "width": 2,
+     "center": 2.0,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の青2 + 青矢印",
+   "v3_hold_start_finger": "左3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 142080,
+   "chain_start_measure": "74.0.0000",
+   "chain_end_tick": 142320,
+   "chain_end_measure": "74.0.1250",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 142080,
+     "lane": 7,
+     "width": 5,
+     "center": 9.5,
+     "role": "start"
+    },
+    {
+     "tick": 142320,
+     "lane": 7,
+     "width": 5,
+     "center": 9.5,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の赤3 + 赤矢印 (推測: 74.0のスライド)",
+   "v3_hold_start_finger": "右3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 142320,
+   "chain_start_measure": "74.0.1250",
+   "chain_end_tick": 143280,
+   "chain_end_measure": "74.0.6250",
+   "hand": "left",
+   "user_arrow_color": "blue",
+   "cells": [
+    {
+     "tick": 142320,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "role": "start"
+    },
+    {
+     "tick": 143280,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の青2 + 青矢印",
+   "v3_hold_start_finger": "左3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 143040,
+   "chain_start_measure": "74.0.5000",
+   "chain_end_tick": 143760,
+   "chain_end_measure": "74.0.8750",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 143040,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "role": "start"
+    },
+    {
+     "tick": 143730,
+     "lane": 6,
+     "width": 3,
+     "center": 7.5,
+     "role": "hidden_mid"
+    },
+    {
+     "tick": 143760,
+     "lane": 4,
+     "width": 4,
+     "center": 6.0,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の赤3 + 赤矢印 (メイト対の先行)",
+   "v3_hold_start_finger": "右3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 143280,
+   "chain_start_measure": "74.0.6250",
+   "chain_end_tick": 143760,
+   "chain_end_measure": "74.0.8750",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 143280,
+     "lane": 3,
+     "width": 3,
+     "center": 4.5,
+     "role": "start"
+    },
+    {
+     "tick": 143520,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "role": "hidden_mid"
+    },
+    {
+     "tick": 143730,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "role": "hidden_mid"
+    },
+    {
+     "tick": 143760,
+     "lane": 8,
+     "width": 4,
+     "center": 10.0,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の赤2 + 赤矢印 (メイト対の後続)",
+   "v3_hold_start_finger": "右2",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 144960,
+   "chain_start_measure": "75.0.5000",
+   "chain_end_tick": 145439,
+   "chain_end_measure": "75.0.7495",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 144960,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "role": "start"
+    },
+    {
+     "tick": 145439,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の赤2 + 赤矢印",
+   "v3_hold_start_finger": "右3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 144960,
+   "chain_start_measure": "75.0.5000",
+   "chain_end_tick": 145440,
+   "chain_end_measure": "75.0.7500",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 144960,
+     "lane": 5,
+     "width": 3,
+     "center": 6.5,
+     "role": "start"
+    },
+    {
+     "tick": 145440,
+     "lane": 9,
+     "width": 3,
+     "center": 10.5,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の赤2 + 赤矢印",
+   "v3_hold_start_finger": "右2",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 145440,
+   "chain_start_measure": "75.0.7500",
+   "chain_end_tick": 145919,
+   "chain_end_measure": "75.0.9995",
+   "hand": "left",
+   "user_arrow_color": "blue",
+   "cells": [
+    {
+     "tick": 145440,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "role": "start"
+    },
+    {
+     "tick": 145919,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の青2 + 青矢印",
+   "v3_hold_start_finger": "左3",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 145440,
+   "chain_start_measure": "75.0.7500",
+   "chain_end_tick": 145920,
+   "chain_end_measure": "76.0.0000",
+   "hand": "left",
+   "user_arrow_color": "blue",
+   "cells": [
+    {
+     "tick": 145440,
+     "lane": 4,
+     "width": 3,
+     "center": 5.5,
+     "role": "start"
+    },
+    {
+     "tick": 145920,
+     "lane": 0,
+     "width": 3,
+     "center": 1.5,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の青矢印 (数字なし、L0w3と対)",
+   "v3_hold_start_finger": "左2",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 147600,
+   "chain_start_measure": "76.0.8750",
+   "chain_end_tick": 148080,
+   "chain_end_measure": "77.0.1250",
+   "hand": "left",
+   "user_arrow_color": "blue",
+   "cells": [
+    {
+     "tick": 147600,
+     "lane": 4,
+     "width": 1,
+     "center": 4.5,
+     "role": "start"
+    },
+    {
+     "tick": 148080,
+     "lane": 4,
+     "width": 1,
+     "center": 4.5,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の青2 + 青矢印 (m77で確認)",
+   "v3_hold_start_finger": "左2",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 148800,
+   "chain_start_measure": "77.0.5000",
+   "chain_end_tick": 149400,
+   "chain_end_measure": "77.0.8125",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 148800,
+     "lane": 6,
+     "width": 1,
+     "center": 6.5,
+     "role": "start"
+    },
+    {
+     "tick": 149400,
+     "lane": 6,
+     "width": 1,
+     "center": 6.5,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の赤2 + 赤矢印2本 (m77で確認)",
+   "v3_hold_start_finger": "右2",
+   "v3_hand_match": "一致"
+  },
+  {
+   "chain_start_tick": 148800,
+   "chain_start_measure": "77.0.5000",
+   "chain_end_tick": 149400,
+   "chain_end_measure": "77.0.8125",
+   "hand": "right",
+   "user_arrow_color": "red",
+   "cells": [
+    {
+     "tick": 148800,
+     "lane": 8,
+     "width": 1,
+     "center": 8.5,
+     "role": "start"
+    },
+    {
+     "tick": 149400,
+     "lane": 8,
+     "width": 1,
+     "center": 8.5,
+     "role": "end"
+    }
+   ],
+   "basis": "始点の赤2 + 赤矢印2本 (m77で確認)",
+   "v3_hold_start_finger": "右3",
+   "v3_hand_match": "一致"
+  }
+ ]
+}
